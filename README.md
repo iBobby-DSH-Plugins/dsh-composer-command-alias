@@ -11,7 +11,7 @@ Picking a candidate replaces its trigger token. Dismissing the menu or sending w
 
 ## Compatibility
 
-Verified: DSH 0.2.2-rc.2 (source review, automated checks, and isolated Web checks): `、` opened native command/skill menus, `$acceptance` opened only skills, Escape preserved the draft, and selecting `compact` ran the native command. Desktop and real IME interaction remain untested.
+Verified with DSH 0.3.0-rc.1 through source review and automated checks. Desktop testing is pending.
 
 ## Install
 

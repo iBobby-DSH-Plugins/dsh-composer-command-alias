@@ -1,4 +1,5 @@
 import * as React from 'react'
+import type {} from '@deepseek-ai/dsh-client-ui-session/client'
 import type { Context } from '@deepseek-ai/cordis'
 import type {
   SessionInput as PublicSessionInput,
