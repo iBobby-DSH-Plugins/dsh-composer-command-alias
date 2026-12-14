@@ -11,7 +11,7 @@ Picking a candidate replaces its trigger token. Dismissing the menu or sending w
 
 ## Compatibility
 
-Verified with DSH 0.3.0-rc.1 through source review and automated checks. Desktop testing is pending.
+Verified with DSH 0.3.0-rc.2 through source review and automated checks. Desktop testing is pending.
 
 ## Install
 
