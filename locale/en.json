@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Comma & Skill Triggers",
+    "title": "Command Shortcuts",
     "description": "「、」 opens the command menu and 「$」/「￥」 open a skills-only menu. A pick replaces the trigger; an unused trigger stays in the draft as typed."
   }
 }
