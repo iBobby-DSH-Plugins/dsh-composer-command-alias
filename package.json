@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-composer-command-alias",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
@@ -25,7 +25,7 @@
     "src"
   ],
   "engines": {
-    "dsh": "0.3.0-rc.1 || 0.3.0-rc.2"
+    "dsh": "0.3.0-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.4"
   },
   "dsh": {
     "bundle": {
@@ -43,15 +43,15 @@
     "@types/node": "22.20.5",
     "@types/react": "19.3.2",
     "react": "19.3.1",
-    "@deepseek-ai/dsh-client-ui-conversation": "0.3.0-rc.2",
-    "@deepseek-ai/cordis": "4.2.0",
-    "@deepseek-ai/dsh-client-ui-input-trigger": "0.3.0-rc.2",
-    "@deepseek-ai/dsh-api-session-controller": "0.3.0-rc.2",
-    "@deepseek-ai/dsh-client-ui-slots": "0.3.0-rc.2",
-    "@deepseek-ai/dsh-session": "0.3.0-rc.2",
-    "@deepseek-ai/dsh-client-locale": "0.3.0-rc.2",
-    "@deepseek-ai/dsh-client-ui-renderer": "0.3.0-rc.2",
-    "@deepseek-ai/dsh-client-ui-session": "0.3.0-rc.2"
+    "@deepseek-ai/dsh-client-ui-conversation": "0.3.0-rc.4",
+    "@deepseek-ai/cordis": "4.2.1",
+    "@deepseek-ai/dsh-client-ui-input-trigger": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-api-session-controller": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-client-ui-slots": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-session": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-client-locale": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-client-ui-session": "0.3.0-rc.4"
   },
   "scripts": {
     "typecheck": "tsc -p tsconfig.host.json && tsc -p tsconfig.client.json",
