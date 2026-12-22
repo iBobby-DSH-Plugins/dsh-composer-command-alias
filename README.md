@@ -1,41 +1,31 @@
-# DSH Composer Trigger Aliases
+# 命令与技能快捷键
 
-[English](README.md) | [简体中文](README.zh.md)
+简体中文 · [English](https://github.com/iBobby-DSH-Plugins/dsh-composer-command-alias/blob/main/README.en.md)
 
-A browser-side DSH plugin that opens native composer menus without rewriting the draft:
+直接用中文顿号调出命令，或用美元、人民币符号筛选技能。
 
-- `、` opens the command and skill menu normally triggered by `/`.
-- `$` and `￥` open only the skill menu.
+已验证 DSH 0.3.0-rc.4 的源码、自动化检查及隔离 Web 加载，尚未在该版 Desktop 实测。
 
-Picking a candidate replaces its trigger token. Dismissing the menu or sending without a selection keeps the typed text unchanged. Filtering, keyboard navigation and IME handling use the native menu.
+## 安装与使用
 
-## Compatibility
+在 DSH Desktop 的「插件 → 添加插件 → Git 仓库」中粘贴以下地址，安装后完全退出并重新打开 DSH。
 
-Verified with DSH 0.3.0-rc.4 through source review and automated checks. Desktop testing is pending.
-
-## Install
-
-For Desktop, launch the app once, quit it, and run the command below with its bundled CLI.
-
-Use a checkout of this repository. Replace the absolute path below with your checkout path and select the profile you actually run:
-
-```sh
-dsh plugin --profile desktop add "link:/absolute/path/to/dsh-composer-command-alias"
+```text
+https://github.com/iBobby-DSH-Plugins/dsh-composer-command-alias.git
 ```
 
-Use `web` instead of `desktop` for a standalone Web profile. The command links the bundle and records `@local/dsh-composer-command-alias` in that profile. Restart the corresponding DSH process and reload its UI.
+在空白输入框试试以下字符。选中候选项才替换触发词，关闭菜单保留原文。
 
-## Use and limits
+| 输入 | 结果 |
+|---|---|
+| `、` | 打开与 `/` 相同的命令和技能菜单 |
+| `$` 或 `￥` | 只列出技能 |
+| `价格$100` | 保留原文 |
 
-- `、` follows the native word-boundary rule: it opens a menu at the start, after whitespace or after punctuation, but stays ordinary text after a letter, digit, underscore or CJK character.
-- `$` and `￥` also work inside Chinese text when followed by a name-shaped query: `用$sectioned` opens skills; `甲$` and `价格$100` stay unchanged.
-- Selecting `$sec` can insert `/sectioned-feature-development `. Deleting a trigger closes the menu; settling an IME composition keeps the matching menu open.
-- Drafts containing reference or quote chips are left alone because their text and editor coordinates differ.
-- Skill aliases require the profile to load `@deepseek-ai/dsh-client-ui-skill`. Other full-width variants, including `／`, are outside scope.
-- The plugin relies on composer implementation seams that can change in a DSH upgrade.
+![输入顿号打开原生命令菜单](https://raw.githubusercontent.com/iBobby-DSH-Plugins/dsh-composer-command-alias/main/docs/images/commands.webp)
 
-[Development, compatibility checks and IME diagnostics](docs/DEVELOPMENT.md)
+顿号在句首、空白或标点后触发。含引用或参考卡片的草稿不处理。技能菜单需要 DSH 原生技能界面。[使用边界](https://github.com/iBobby-DSH-Plugins/dsh-composer-command-alias/blob/main/docs/DEVELOPMENT.md)
 
-## License
+## 来源与许可
 
-This repository's original code and documentation are licensed under [MITNC-1.0](LICENSE).
+iBobby 的原创代码和文档采用 [MITNC-1.0](LICENSE)。
