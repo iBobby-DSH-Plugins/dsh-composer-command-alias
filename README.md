@@ -35,3 +35,7 @@ Use `web` instead of `desktop` for a standalone Web profile. The command links t
 - The plugin relies on composer implementation seams that can change in a DSH upgrade.
 
 [Development, compatibility checks and IME diagnostics](docs/DEVELOPMENT.md)
+
+## License
+
+This repository's original code and documentation are licensed under [MITNC-1.0](LICENSE).

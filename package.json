@@ -2,6 +2,7 @@
   "name": "@local/dsh-composer-command-alias",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "description": "Typing the Chinese enumeration comma at the start of a message (or after a space) opens the same slash-command menu as typing /.",
   "main": "lib/index.js",
@@ -18,6 +19,7 @@
     "icon.svg",
     "README.md",
     "README.zh.md",
+    "LICENSE",
     "docs",
     "lib",
     "src"

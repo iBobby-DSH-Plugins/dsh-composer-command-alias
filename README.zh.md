@@ -35,3 +35,7 @@ dsh plugin --profile desktop add "link:/absolute/path/to/dsh-composer-command-al
 - 插件使用输入框内部实现接口，DSH 升级可能改变这些接口。
 
 [开发、兼容性检查与输入法诊断（英文）](docs/DEVELOPMENT.md)
+
+## 许可
+
+本仓库的原创代码与文档采用 [MITNC-1.0](LICENSE) 许可。
