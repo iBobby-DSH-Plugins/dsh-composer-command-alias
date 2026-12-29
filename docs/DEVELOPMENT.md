@@ -17,7 +17,7 @@ The plugin therefore drives the pipeline directly, through surfaces the composer
 
 No panel markup is reimplemented. The visible surface is one invisible resident of the `conversation.input.overlay` slot, which subscribes to the session's input state and releases everything when the composer unmounts.
 
-The non-declared seams are `[data-composer-input]`, `SessionInput.caretSpan()`, the editor's `registerUpdateListener`, and the controller's `track()` / `toggleSource()`. They are implementation details rather than plugin extension points; recheck them against the target DSH source during upgrades.
+The non-declared seams are `input.editor.getRootElement()`, `SessionInput.caretSpan()`, the editor's `registerUpdateListener`, and the controller's `track()` / `toggleSource()`. They are implementation details rather than plugin extension points; recheck them against the target DSH source during upgrades.
 
 ## Verification
 

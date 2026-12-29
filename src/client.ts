@@ -28,6 +28,7 @@ declare global {
 // Concrete editor seam used by the original alias adapter; not exposed by public SessionInput.
 interface SessionInput extends PublicSessionInput {
   editor: {
+    getRootElement(): HTMLElement | null
     isComposing(): boolean
     registerUpdateListener(
       listener: (payload: { tags: Set<string> }) => void,
@@ -54,7 +55,6 @@ const SKILL_QUERY_START = /^[A-Za-z_]$/
 /** The menu source name ui-skill registers (skill candidates live there). */
 const SKILL_SOURCE = 'skill'
 /** The composer's editable root; read only to confirm it holds the focus. */
-const COMPOSER = '[data-composer-input]'
 const WORD_CHAR = /[\p{L}\p{N}_]/u
 const WHITESPACE = /\s/u
 
@@ -148,8 +148,8 @@ function record(event: string, data: Record<string, unknown>) {
 }
 
 /** @returns the composer's rendered text, newlines escaped for one-line logs. */
-function composerText() {
-  const root = document.querySelector<HTMLElement>(COMPOSER)
+function composerText(input: SessionInput) {
+  const root = input.editor.getRootElement()
   if (root === null) return null
   return root.innerText.replace(/\n/gu, '\\n')
 }
@@ -167,7 +167,7 @@ function editorInfo(input: SessionInput) {
   }
   return {
     composing,
-    dom: composerText(),
+    dom: composerText(input),
     focus: document.activeElement?.tagName ?? null,
   }
 }
@@ -336,7 +336,7 @@ function installDebug(
           })(),
         })
         later(() => {
-          record('editor.commit.dom', { dom: composerText() })
+          record('editor.commit.dom', { dom: composerText(input) })
         })
       }),
     )
@@ -550,8 +550,8 @@ function hasQuoteChip(input: SessionInput) {
 }
 
 function composerCaret(input: SessionInput) {
-  const root = document.querySelector<HTMLElement>(COMPOSER)
-  if (root === null || !root.contains(document.activeElement)) return null
+  const root = input.editor.getRootElement()
+  if (root === null || !root.contains(root.ownerDocument.activeElement) || input.editor.isComposing()) return null
   const span = input.caretSpan()
   if (span.start !== span.end) return null
   return span.end

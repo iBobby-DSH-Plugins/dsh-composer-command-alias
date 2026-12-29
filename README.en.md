@@ -24,7 +24,7 @@ Try these characters in an empty composer. Selecting an item replaces the trigge
 
 ![Native commands opened by typing 、](https://raw.githubusercontent.com/iBobby-DSH-Plugins/dsh-composer-command-alias/main/docs/images/commands.webp)
 
-The comma works at the start or after whitespace or punctuation. Drafts with quotes or reference chips are skipped. Skill shortcuts require the native skill UI. [Details](https://github.com/iBobby-DSH-Plugins/dsh-composer-command-alias/blob/main/docs/DEVELOPMENT.md)
+Only the focused composer opens a menu when conversations are side by side. The comma works at the start or after whitespace or punctuation. Drafts with quotes or reference chips are skipped. Skill shortcuts require the native skill UI. [Details](https://github.com/iBobby-DSH-Plugins/dsh-composer-command-alias/blob/main/docs/DEVELOPMENT.md)
 
 ## Sources and licensing
 

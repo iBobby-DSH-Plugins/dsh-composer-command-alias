@@ -24,7 +24,7 @@ https://github.com/iBobby-DSH-Plugins/dsh-composer-command-alias.git
 
 ![输入顿号打开原生命令菜单](https://raw.githubusercontent.com/iBobby-DSH-Plugins/dsh-composer-command-alias/main/docs/images/commands.webp)
 
-顿号在句首、空白或标点后触发。含引用或参考卡片的草稿不处理。技能菜单需要 DSH 原生技能界面。[使用边界](https://github.com/iBobby-DSH-Plugins/dsh-composer-command-alias/blob/main/docs/DEVELOPMENT.md)
+多个会话并排时，只有聚焦的输入框会打开菜单。顿号在句首、空白或标点后触发。含引用或参考卡片的草稿不处理。技能菜单需要 DSH 原生技能界面。[使用边界](https://github.com/iBobby-DSH-Plugins/dsh-composer-command-alias/blob/main/docs/DEVELOPMENT.md)
 
 ## 来源与许可
 
